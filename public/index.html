@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ff6b2c">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Aye">
+<title>Aye Machine</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1 class="sr">Aye Machine, a beat maker built on one sound</h1>
+<main>
+  <section class="deck" aria-label="Controls">
+    <button id="word" class="word" aria-label="Play the aye"><span>A</span><span>y</span><span>e</span></button>
+    <div class="transport">
+      <button id="play" class="play" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M6 3.5v17l14-8.5z"/><path class="i-stop" d="M5 5h14v14H5z"/></svg>
+        <span id="playText">Play</span>
+      </button>
+      <button id="rec" aria-pressed="false" title="Play the keys while the beat runs and they land on the grid">Record keys</button>
+    </div>
+    <div class="tempo">
+      <label for="bpm">Tempo</label>
+      <output id="bpmOut" for="bpm">140</output>
+      <input id="bpm" type="range" min="60" max="220" step="1">
+      <div class="row"><button id="half">Half</button><button id="dbl">Double</button><button id="tap">Tap</button></div>
+    </div>
+    <div class="sliders" id="sliders"></div>
+  </section>
+
+  <section class="board" aria-label="Beat grid">
+    <div class="bar">
+      <div class="set" role="group" aria-label="Pattern" id="pats"></div>
+      <button id="chain" aria-pressed="false" title="Play every pattern that has something in it, in order">Chain</button>
+      <button id="copy">Copy to next</button>
+      <span class="gap"></span>
+      <button id="undo">Undo</button>
+      <button id="clear">Clear</button>
+    </div>
+    <div class="bar brushes"><div class="set" role="radiogroup" aria-label="How the next aye sounds" id="brushes"></div></div>
+    <div class="halves set" role="group" aria-label="Steps shown"><button data-half="0" aria-pressed="true">Steps 1–8</button><button data-half="1" aria-pressed="false">Steps 9–16</button></div>
+    <div id="ayes" class="grid ayes" role="grid" aria-label="Ayes by pitch"></div>
+    <div id="drums" class="grid drums" role="grid" aria-label="Drums"></div>
+    <div class="bar foot">
+      <div class="set" role="group" aria-label="Starting points" id="presets"></div>
+      <button id="surprise" class="solid">Surprise me</button>
+      <span class="gap"></span>
+      <label class="btn">Swap the sound<input id="file" type="file" accept="audio/*" class="sr"></label>
+      <button id="reset" hidden>Back to aye</button>
+      <button id="save">Save as WAV</button>
+    </div>
+    <p id="status" role="status">Space plays. Keys A to K hit the ayes, 1 to 5 pick the style. Tap an 808 or hat again to change it.</p>
+  </section>
+</main>
+<script src="sample.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

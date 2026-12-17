@@ -1,0 +1,11 @@
+{
+  "name": "ayemachine",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "cf deploy ./public"
+  },
+  "devDependencies": {
+    "cf": "^1.1.0"
+  }
+}
