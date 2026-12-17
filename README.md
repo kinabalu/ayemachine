@@ -60,4 +60,10 @@ The site is an assets-only Cloudflare Worker, configured in `cloudflare.config.t
 
 The 0.36-second "aye" is cut from "My Soul". It belongs to its rights holders and has not been cleared. If you release a beat made here, clear the sample or swap in your own sound. The full songs are not in this repo.
 
-Fonts: [Bagel Fat One](https://fonts.google.com/specimen/Bagel+Fat+One) and [Schibsted Grotesk](https://fonts.google.com/specimen/Schibsted+Grotesk).
+## License
+
+The code and write-up are under the [MIT License](LICENSE). It does not cover:
+
+- **The "aye" sample** (`aye.wav` and `public/sample.js`), which belongs to its rights holders.
+- **The spectrogram and analysis inputs**, as far as they derive from the two songs.
+- **The fonts**, [Bagel Fat One](https://fonts.google.com/specimen/Bagel+Fat+One) and [Schibsted Grotesk](https://fonts.google.com/specimen/Schibsted+Grotesk), which are under the SIL Open Font License. Their license texts are in `public/assets/fonts/`.

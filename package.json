@@ -1,6 +1,7 @@
 {
   "name": "ayemachine",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "deploy": "cf deploy ./public"
